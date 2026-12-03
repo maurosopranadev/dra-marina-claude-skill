@@ -1,6 +1,6 @@
 ---
 name: posts-instagram-dra-marina
-description: Cria postagens de Instagram para a Clínica Sorriso Claro da Dra. Marina Albuquerque (dentista): tema, legenda, hashtags e prompt de imagem. Use em "post para a clínica", "legenda de Instagram", "ideia de post" ou "carrossel da Dra. Marina".
+description: 'Cria postagens de Instagram para a Clínica Sorriso Claro da Dra. Marina Albuquerque (dentista): tema, legenda, hashtags e prompt de imagem. Use em "post para a clínica", "legenda de Instagram", "ideia de post" ou "carrossel da Dra. Marina".'
 ---
 
 # Skill: postagens de Instagram da Dra. Marina
